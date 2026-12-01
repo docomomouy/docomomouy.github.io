@@ -1371,14 +1371,7 @@ function vContacto(params) {
             <p style="margin-top:12px;color:var(--ink-2)">La membresía está abierta a personas, estudiantes, instituciones y empresas. Elegí «Membresía e incorporación» en el formulario y te responderemos con las condiciones vigentes.</p>
           </div>
         </div>
-        <form id="form" novalidate aria-describedby="form-note">
-          <p id="form-note" class="notice" style="margin-bottom:32px">Prototipo: el formulario valida los datos pero no envía mensajes. En la versión publicada se conectará a un servicio de correo o al CMS.</p>
-          <div class="field"><label for="c-nombre">Nombre</label><input id="c-nombre" name="nombre" autocomplete="name" required></div>
-          <div class="field"><label for="c-mail">Correo electrónico</label><input id="c-mail" name="mail" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="c-motivo">Motivo</label><select id="c-motivo" name="motivo">${Object.entries(motivos).map(([k,v])=>`<option value="${k}"${k===sel?" selected":""}>${v}</option>`).join("")}</select></div>
-          <div class="field"><label for="c-msg">Mensaje</label><p class="hint" id="c-msg-h">Si proponés una obra, indicá nombre, autoría, ubicación y fuentes conocidas.</p><textarea id="c-msg" name="mensaje" required aria-describedby="c-msg-h"></textarea></div>
-          <button class="btn" type="submit">Enviar consulta</button>
-          <div class="form-status" id="status" role="status" aria-live="polite"></div>
+                 <div class="form-status" id="status" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>`,
