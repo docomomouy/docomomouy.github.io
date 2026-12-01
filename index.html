@@ -32,7 +32,7 @@
   --ultramar:#1B2C8F;   /* plano institucional, enlaces */
   --ultramar-2:#3347C6;
   --on-ultramar:#FFFFFF;
-  --signal:#F0B000;     /* señal: contenido demostrativo */
+  --signal:#F0B000;     /* señal: novedades */
 
   /* Tipografía */
   --f-sans:Arial,"Liberation Sans",Helvetica,sans-serif;
@@ -892,7 +892,7 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const fecha = f => { const [y,m,d] = f.split("-"); return d ? `${+d} de ${MESES[+m-1]} de ${y}` : `${cap(MESES[+m-1])} de ${y}`; };
 const autores = o => o.autores.join(", ");
 const obraBy = slug => D.obras.find(o => o.slug === slug);
-const demoTag = on => on ? `<span class="demo">Contenido demostrativo</span>` : "";
+const demoTag = on => on ? `<span class="demo">novedades</span>` : "";
 
 /* Marcador de imagen: indica proporción y función de la fotografía prevista */
 function ph(img, cls = "", caption = "") {
